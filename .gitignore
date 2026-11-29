@@ -1,0 +1,24 @@
+# --- PyInstaller (archivos generados al compilar el .exe) ---
+build/
+dist/
+*.spec
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# --- Datos del juego (se generan al jugar) ---
+puntajes.json
+
+# --- Empaquetados / binarios grandes ---
+*.zip
+*.exe
+
+# --- Sistema operativo ---
+Thumbs.db
+Desktop.ini
+.DS_Store
